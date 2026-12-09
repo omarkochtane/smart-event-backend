@@ -1,0 +1,12 @@
+# Exemple de configuration : copier vers le nom sans .example puis renseigner VOS valeurs.
+# (le vrai fichier est ignore par Git car il contient des secrets)
+server.port=8081
+spring.profiles.active=mysql
+spring.datasource.url=jdbc:h2:file:./data/smartevent;MODE=MySQL
+spring.datasource.username=
+spring.datasource.password=
+spring.jpa.hibernate.ddl-auto=update
+spring.jpa.open-in-view=false
+app.jwt.secret=
+app.jwt.days=
+app.admin-emails=

@@ -1,0 +1,22 @@
+# --- Spring Boot / Gradle ---
+.gradle/
+build/
+out/
+*.iml
+local.properties
+!gradle/wrapper/gradle-wrapper.jar
+
+# --- Base locale + configuration contenant des secrets ---
+data/
+*.mv.db
+*.trace.db
+src/main/resources/application.properties
+src/main/resources/application-*.properties
+.claude/
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+~$*
+.idea/
+.vscode/
